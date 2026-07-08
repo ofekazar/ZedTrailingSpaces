@@ -1,0 +1,11 @@
+{
+  "name": "trailing-space-highlighter",
+  "version": "0.0.1",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build:extension": "node scripts/build-extension.js",
+    "check": "npm test && cargo check --locked --target wasm32-wasip2",
+    "test": "node --test"
+  }
+}
